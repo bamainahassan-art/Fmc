@@ -1,0 +1,6 @@
+{
+  "name": "Federal Medical Centre, Birnin Kudu — Staff Attendance & Shift System",
+  "description": "Centralized Staff Attendance, Duty Roster, Shift Rotation, Leave, and Workforce Management System for Federal Medical Centre, Birnin Kudu, Jigawa State, Nigeria.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
